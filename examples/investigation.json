@@ -1,0 +1,89 @@
+{
+  "mode": "template",
+  "model": null,
+  "review_required": true,
+  "packet_sha256": "2f44ba75457ad0101fd298a953f5b908edacb98326c751beda1ca21c83ef312d",
+  "draft": {
+    "executive_summary": "Review 11 hunt leads. Available metadata does not establish compromise.",
+    "observations": [
+      {
+        "text": "WIN-001: Office application spawned a shell (subject-1).",
+        "evidence_ids": [
+          "E0001"
+        ]
+      },
+      {
+        "text": "WIN-002: PowerShell encoded command (subject-1).",
+        "evidence_ids": [
+          "E0001"
+        ]
+      },
+      {
+        "text": "WIN-005: Office-spawned shell made a network connection (subject-1).",
+        "evidence_ids": [
+          "E0001",
+          "E0002"
+        ]
+      },
+      {
+        "text": "WIN-003: Rundll32 script protocol (subject-1).",
+        "evidence_ids": [
+          "E0003"
+        ]
+      },
+      {
+        "text": "WIN-004: Scheduled task creation (subject-1).",
+        "evidence_ids": [
+          "E0004"
+        ]
+      },
+      {
+        "text": "WIN-004: Scheduled task creation (subject-1).",
+        "evidence_ids": [
+          "E0005"
+        ]
+      },
+      {
+        "text": "AWS-001: Access key created (subject-2).",
+        "evidence_ids": [
+          "E0006"
+        ]
+      },
+      {
+        "text": "AWS-004: Repeated failed console authentication (subject-3).",
+        "evidence_ids": [
+          "E0007",
+          "E0008",
+          "E0009"
+        ]
+      },
+      {
+        "text": "AWS-002: Identity permissions changed (subject-2).",
+        "evidence_ids": [
+          "E0010"
+        ]
+      },
+      {
+        "text": "AWS-003: CloudTrail logging configuration changed (subject-2).",
+        "evidence_ids": [
+          "E0011"
+        ]
+      },
+      {
+        "text": "AWS-005: Credential creation followed by permission and logging changes (subject-2).",
+        "evidence_ids": [
+          "E0006",
+          "E0010",
+          "E0011"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "Activity may reflect authorized administration or adversary behavior; verify source evidence."
+    ],
+    "next_steps": [
+      "Review the original events using the local evidence map.",
+      "Confirm authorization and inspect surrounding telemetry."
+    ]
+  }
+}

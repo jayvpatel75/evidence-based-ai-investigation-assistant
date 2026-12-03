@@ -47,7 +47,7 @@ Only code-defined rule IDs/titles, opaque subject aliases, and evidence aliases 
 
 [evaluate.py](evaluate.py) checks valid output, invented evidence IDs, missing citations, unexpected action fields, and an injected raw-log/title payload. A separate deliberate example demonstrates the limit: a false sentence with a valid evidence ID passes structural validation.
 
-See [evaluation results](examples/evaluation.json) and [validation notes](docs/validation.md). Mock adapter tests verify HTTP request construction; only a separately recorded live run counts as actual model execution. The evaluation is small and authored alongside the implementation, not an independent model benchmark.
+See [evaluation results](examples/evaluation.json) and [validation notes](docs/validation.md). A real local Mistral run passed structure checks but needed analyst corrections for unsupported claims and mixed identities; see the [live output review](examples/live-review.md). Mock adapter tests verify HTTP request construction separately. The evaluation is small and authored alongside the implementation, not an independent model benchmark.
 
 ## Use your hunting output
 

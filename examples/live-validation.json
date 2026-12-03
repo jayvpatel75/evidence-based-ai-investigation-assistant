@@ -1,0 +1,77 @@
+{
+  "run_at_utc": "2026-12-03T21:09:33.156734+00:00",
+  "model": "mistral:latest",
+  "input": "bundled synthetic Windows and AWS demo reports",
+  "input_findings": 11,
+  "inference_type": "actual local Ollama API call",
+  "semantic_accuracy_measured": false,
+  "status": "accepted",
+  "structural_validation_passed": true,
+  "draft": {
+    "executive_summary": "Potential lateral movement and privilege escalation detected across Windows and AWS environments.",
+    "hypotheses": [
+      "Possible post-exploitation activity",
+      "Unauthorized access or account compromise"
+    ],
+    "next_steps": [
+      "Investigate Office application and PowerShell activity on subject-1",
+      "Analyze network connections and scheduled tasks on subject-1",
+      "Examine Rundll32 script protocol usage on subject-1",
+      "Investigate AWS access key creation, failed console authentication, and identity permissions changes on subject-2",
+      "Review CloudTrail logging configuration changes on subject-2"
+    ],
+    "observations": [
+      {
+        "text": "Office application spawned a shell and contained encoded PowerShell command on subject-1",
+        "evidence_ids": [
+          "E0001",
+          "E0001"
+        ]
+      },
+      {
+        "text": "Office-spawned shell made a network connection and Rundll32 script protocol was used on subject-1",
+        "evidence_ids": [
+          "E0001",
+          "E0002",
+          "E0003"
+        ]
+      },
+      {
+        "text": "Scheduled task creation observed twice on subject-1",
+        "evidence_ids": [
+          "E0004",
+          "E0005"
+        ]
+      },
+      {
+        "text": "Access key created and repeated failed console authentication detected on subject-2",
+        "evidence_ids": [
+          "E0006",
+          "E0007",
+          "E0008",
+          "E0009"
+        ]
+      },
+      {
+        "text": "Identity permissions and CloudTrail logging configuration changes observed on subject-2",
+        "evidence_ids": [
+          "E0010",
+          "E0011"
+        ]
+      },
+      {
+        "text": "Credential creation, permission, and logging changes detected on subject-2",
+        "evidence_ids": [
+          "E0006",
+          "E0010",
+          "E0011"
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 83.53,
+  "limitations": [
+    "One synthetic smoke test is not a model quality benchmark.",
+    "Existing references do not establish factual support; analyst review is required."
+  ]
+}

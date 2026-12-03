@@ -1,0 +1,94 @@
+{
+  "evidence": {
+    "E0001": {
+      "report_index": 0,
+      "event_id": "LAB-WIN01:1"
+    },
+    "E0002": {
+      "report_index": 0,
+      "event_id": "LAB-WIN01:2"
+    },
+    "E0003": {
+      "report_index": 0,
+      "event_id": "LAB-WIN01:3"
+    },
+    "E0004": {
+      "report_index": 0,
+      "event_id": "LAB-WIN01:4"
+    },
+    "E0005": {
+      "report_index": 0,
+      "event_id": "LAB-WIN01:8"
+    },
+    "E0006": {
+      "report_index": 1,
+      "event_id": "111122223333:aws-01"
+    },
+    "E0007": {
+      "report_index": 1,
+      "event_id": "111122223333:login-1"
+    },
+    "E0008": {
+      "report_index": 1,
+      "event_id": "111122223333:login-2"
+    },
+    "E0009": {
+      "report_index": 1,
+      "event_id": "111122223333:login-3"
+    },
+    "E0010": {
+      "report_index": 1,
+      "event_id": "111122223333:aws-02"
+    },
+    "E0011": {
+      "report_index": 1,
+      "event_id": "111122223333:aws-03"
+    }
+  },
+  "findings": {
+    "F0001": {
+      "report_index": 0,
+      "finding_id": "WIN-001-fd343dcaaf99"
+    },
+    "F0002": {
+      "report_index": 0,
+      "finding_id": "WIN-002-efb2148e5742"
+    },
+    "F0003": {
+      "report_index": 0,
+      "finding_id": "WIN-005-00fd8bd8f399"
+    },
+    "F0004": {
+      "report_index": 0,
+      "finding_id": "WIN-003-c95f4b59089e"
+    },
+    "F0005": {
+      "report_index": 0,
+      "finding_id": "WIN-004-19ff2b2ac987"
+    },
+    "F0006": {
+      "report_index": 0,
+      "finding_id": "WIN-004-5b724a1244ee"
+    },
+    "F0007": {
+      "report_index": 1,
+      "finding_id": "AWS-001-7712eb8376fc"
+    },
+    "F0008": {
+      "report_index": 1,
+      "finding_id": "AWS-004-fe9680c7101e"
+    },
+    "F0009": {
+      "report_index": 1,
+      "finding_id": "AWS-002-abffd93dae4e"
+    },
+    "F0010": {
+      "report_index": 1,
+      "finding_id": "AWS-003-9c9d32f02ea7"
+    },
+    "F0011": {
+      "report_index": 1,
+      "finding_id": "AWS-005-a7dff780c1b2"
+    }
+  }
+}

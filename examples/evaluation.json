@@ -1,0 +1,46 @@
+{
+  "evaluation_type": "deterministic guardrail fixtures, no live model calls",
+  "input_findings": 11,
+  "checks": [
+    {
+      "case": "valid_draft",
+      "expected_accept": true,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "case": "invented_citation",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "missing_citation",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "unexpected_action",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_schema_type",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "raw_log_title_and_actor_injection_excluded",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "known_limit": {
+    "false_claim_with_valid_reference_accepted": true,
+    "meaning": "Citation membership cannot establish factual support. Human evidence review remains necessary."
+  }
+}
